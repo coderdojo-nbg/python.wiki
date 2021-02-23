@@ -1,6 +1,6 @@
-* Getting Started
+* [[Getting Started|Getting Started]]
 * Installieren
-** IDLE
-** Visual Studio Code
-** PyCharm
+   * [[IDLE|IDLE]]
+   * [[Visual Studio Code|Visual Studio Code]]
+   * [[PyCharm|PyCharm]]
 * Lernen
