@@ -28,7 +28,7 @@ Unter Linux stehen diverse Versionen für Python 3 in den Paketquellen zur Verf�
 
 IDLE steht für "Integrated Development and Learning Environment" und ist eine einfache IDE, die gut für Einsteigerinnen geeignet ist. Sie funktioniert auf so ziemlich allen Betriebssystemen.
 
-Installation:
+**Installation**
 
 Unter Windows und MacOS X ist IDLE Teil der Pythoninstallation, du musst nichts weiter tun.
 
