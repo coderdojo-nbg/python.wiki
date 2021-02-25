@@ -34,6 +34,4 @@ Unter Windows und MacOS X ist IDLE Teil der Pythoninstallation, du musst nichts 
 
 Unter Linux muss IDLE als eigenes Paket installiert werden und zwar in derselben Version wie Python. Suche in deiner Paketverwaltung nach "idle" und wähle das Paket mit der gleichen Versionsnummer wie das installierte Pythonpaket.
 
-### Visual Studio Code
 
-### PyCharm
